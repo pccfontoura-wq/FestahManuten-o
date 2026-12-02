@@ -1,0 +1,25 @@
+﻿INVENTÁRIO DA FROTA & PARÂMETROS BASE DE MANUTENÇÃO (OPERAÇÃO MISTA);;;;;;;;
+Dados extraídos dos 12 CRLVs enviados | Base recomendada por fabricante para Operação Mista (ciclo em km ou 6–12 meses, o que ocorrer primeiro);;;;;;;;
+;;;;;;;;
+Placa;Marca / Modelo / Versão;Ano Fab/Mod;Categoria;Motorização & Norma Emissões;Combustível;PBT (t);Chassi (VIN);Observações CRLV
+FKA3I92;VW / 13.190 CRM 4X2;2013/2013;Caminhão (Médio);MAN D08 4.6L 186cv - Euro 5 (SCR/Arla 32);Diesel;13,20;9536E7233DR344639;"Chassi alongado; Carroceria fechada"
+DTB9H16;VW / 13.180 CNM;2008/2008;Caminhão (Médio);MWM 4.12 TCE 4.8L 180cv - Euro 3;Diesel;13,00;9BW7672388R842515;Carroceria fechada
+EIS8E31;VOLVO / VM 210 4X2R;2009/2010;Caminhão (Semipesado);MWM 7A206 (7.2L) 206cv - Euro 3;Diesel;16,80;93KK0A0A6AE120035;Carroceria fechada
+EIS9G01;VOLVO / VM 210 4X2R;2011/2011;Caminhão (Semipesado);MWM 7A206 (7.2L) 206cv - Euro 3;Diesel;16,00;93KK0A0A7BE127416;"Chassi alongado; Carroceria fechada"
+CLK7B46;M.BENZ / ATEGO 2426;2012/2012;Caminhão (Pesado/Truck);MB OM-926 LA 7.2L 256cv - Euro 5 (BlueTec 5 / Arla 32);Diesel;23,00;9BM958094CB864613;"Cabine estendida; Tanque suplem. 1100L"
+EXT8856;IVECO / DAILY 35S14HDCS;2012/2013;Utilitário Carga (VUC);FPT F1C 3.0L 150cv - Euro 5 (EGR - sem Arla);Diesel;3,50;93ZC35B01D8441244;Carroceria fechada
+FUR4033;IVECO / DAILY 35S14HDCS;2017/2018;Utilitário Carga (VUC);FPT F1C 3.0L 147cv - Euro 5 (EGR - sem Arla);Diesel;3,50;93ZC35B01J8474598;Carroceria fechada
+FWU6554;IVECO / DAILY 35S14HDCS;2017/2018;Utilitário Carga (VUC);FPT F1C 3.0L 147cv - Euro 5 (EGR - sem Arla);Diesel;3,50;93ZC35B01J8474594;Carroceria fechada
+BWW0A65;IVECO / DAILY 35S14HDCS;2017/2018;Utilitário Carga (VUC);FPT F1C 3.0L 147cv - Euro 5 (EGR - sem Arla);Diesel;3,50;93ZC35B01J8479235;Carroceria fechada
+DKU4525;IVECO / DAILY 35S14HDCS;2019/2019;Utilitário Carga (VUC);FPT F1C 3.0L 147cv - Euro 5 (EGR - sem Arla);Diesel;3,50;93ZC35B01K8486174;Carroceria fechada
+GAX2E44;VW / TIGUAN ALLSPACE R-LINE;2021/2021;Utilitário / SUV;VW EA888 2.0 TSI 220cv + Câmbio DSG DQ500;Gasolina;2,44;3VVJ465N4MM087289;Veículo blindado (atenção extra freios/suspensão)
+BYI8D84;BYD / SONG PLUS PREMIUM DM;2025/2026;Automóvel / SUV Híbrido;1.5 Turbo DM-i Híbrido Plug-in 324cv;Gasolina/Elétrico;2,47;LGXCD4C48T0036307;Veículo blindado (atenção extra freios/suspensão)
+;;;;;;;;
+RESUMO DA FROTA POR CATEGORIA;;;;;;;;
+Categoria;Qtd. Veículos;;;;;;;
+Utilitário Carga (VUC - Iveco Daily);5;;;;;;;
+Caminhão Médio (VW 13.180 / 13.190);2;;;;;;;
+Caminhão Semipesado (Volvo VM 210);2;;;;;;;
+Caminhão Pesado (MB Atego 2426);1;;;;;;;
+Passeio / SUV (Tiguan & BYD Song);2;;;;;;;
+TOTAL DA FROTA;12;;;;;;;

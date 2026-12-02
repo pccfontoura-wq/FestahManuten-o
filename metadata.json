@@ -1,0 +1,6 @@
+{
+  "name": "FrotaGest — Gestão de Manutenção e Controle Financeiro de Frota",
+  "description": "Sistema completo de gestão de manutenção preventiva de frota, controle financeiro por unidade e veículo, RBAC multi-nível, alertas em tempo real, exportação Excel e integração PostgreSQL/Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
